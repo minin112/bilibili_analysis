@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>B站热门视频样本数据分析</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/echarts/dist/echarts.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/echarts-wordcloud/dist/echarts-wordcloud.min.js"></script>
+</head>
+
+<body>
+<div class="container">
+    <h1>B站热门视频数据分析系统</h1>
+
+    <div class="cards">
+        <div class="card"><span>视频总数</span><strong id="videoCount">0</strong></div>
+        <div class="card"><span>总播放量</span><strong id="totalViews">0</strong></div>
+        <div class="card"><span>总点赞数</span><strong id="totalLikes">0</strong></div>
+        <div class="card"><span>总评论数</span><strong id="totalComments">0</strong></div>
+        <div class="card"><span>总收藏数</span><strong id="totalFavorites">0</strong></div>
+        <div class="card"><span>总分享数</span><strong id="totalShares">0</strong></div>
+    </div>
+
+    <div class="dashboard">
+        <div id="authorChart" class="chart"></div>
+        <div id="viewsChart" class="chart"></div>
+        <div id="categoryChart" class="chart"></div>
+        <div id="wordChart" class="chart"></div>
+        <div id="pubdateChart" class="chart"></div>
+        <div id="durationChart" class="chart"></div>
+    </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
